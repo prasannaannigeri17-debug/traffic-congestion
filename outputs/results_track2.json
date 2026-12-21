@@ -1,0 +1,35 @@
+[
+  {
+    "model": "T2-0. Persistence (t-1 -> t)",
+    "track": "Track 2 (24h History -> t+1h)",
+    "train_acc": 0.7287,
+    "val_acc": 0.7191,
+    "test_acc": 0.7209,
+    "train_macro_f1": 0.7295,
+    "val_macro_f1": 0.7201,
+    "test_macro_f1": 0.7212,
+    "train_sec": 0.0
+  },
+  {
+    "model": "T2-1. Lag-XGBoost (it=230)",
+    "track": "Track 2 (24h History -> t+1h)",
+    "train_acc": 0.9658,
+    "val_acc": 0.9215,
+    "test_acc": 0.9272,
+    "train_macro_f1": 0.966,
+    "val_macro_f1": 0.9226,
+    "test_macro_f1": 0.9282,
+    "train_sec": 8.58
+  },
+  {
+    "model": "T2-2. PyTorch LSTM (ep=29)",
+    "track": "Track 2 (24h History -> t+1h)",
+    "train_acc": 0.9195,
+    "val_acc": 0.9072,
+    "test_acc": 0.9128,
+    "train_macro_f1": 0.9201,
+    "val_macro_f1": 0.9086,
+    "test_macro_f1": 0.9138,
+    "train_sec": 132.55
+  }
+]

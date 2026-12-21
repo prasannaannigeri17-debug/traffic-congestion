@@ -1,0 +1,84 @@
+{
+  "class_names": [
+    "Low",
+    "Moderate",
+    "High",
+    "Severe"
+  ],
+  "quartile_cutoffs_train_only": {
+    "Q1_Low_max": 1211.0,
+    "Q2_Moderate_max": 3364.0,
+    "Q3_High_max": 4943.0
+  },
+  "tabular_features": [
+    "hour",
+    "dow",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_holiday",
+    "is_morning_rush",
+    "is_evening_rush",
+    "temp_c",
+    "clouds_all",
+    "rain_log1p",
+    "snow_log1p",
+    "is_rain",
+    "is_snow",
+    "wx_Clear",
+    "wx_Clouds",
+    "wx_Fog_Mist",
+    "wx_Rain",
+    "wx_Snow",
+    "wx_Storm"
+  ],
+  "weather_categories": [
+    "Clear",
+    "Clouds",
+    "Fog_Mist",
+    "Rain",
+    "Snow",
+    "Storm"
+  ],
+  "splits": {
+    "train": {
+      "rows": 28402,
+      "start": "2012-10-02 09:00:00",
+      "end": "2017-05-10 04:00:00",
+      "class_counts": {
+        "0": 7106,
+        "1": 7096,
+        "2": 7105,
+        "3": 7095
+      }
+    },
+    "val": {
+      "rows": 6086,
+      "start": "2017-05-10 05:00:00",
+      "end": "2018-01-19 14:00:00",
+      "class_counts": {
+        "0": 1433,
+        "1": 1463,
+        "2": 1626,
+        "3": 1564
+      }
+    },
+    "test": {
+      "rows": 6087,
+      "start": "2018-01-19 15:00:00",
+      "end": "2018-09-30 23:00:00",
+      "class_counts": {
+        "0": 1461,
+        "1": 1444,
+        "2": 1616,
+        "3": 1566
+      }
+    }
+  },
+  "holiday_hours_fixed": 1203
+}

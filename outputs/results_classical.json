@@ -1,0 +1,58 @@
+[
+  {
+    "model": "0. Baseline (Hour-of-Week Mode)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.8674,
+    "val_acc": 0.873,
+    "test_acc": 0.8793,
+    "train_macro_f1": 0.8672,
+    "val_macro_f1": 0.8739,
+    "test_macro_f1": 0.8801,
+    "train_sec": 0.03
+  },
+  {
+    "model": "1A. Logistic Reg OvA (C=10.0)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.785,
+    "val_acc": 0.781,
+    "test_acc": 0.8009,
+    "train_macro_f1": 0.7836,
+    "val_macro_f1": 0.7809,
+    "test_macro_f1": 0.7995,
+    "train_sec": 0.18
+  },
+  {
+    "model": "1B. Poly(deg=2) LogReg (C=10.0)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.8735,
+    "val_acc": 0.8681,
+    "test_acc": 0.8747,
+    "train_macro_f1": 0.8732,
+    "val_macro_f1": 0.869,
+    "test_macro_f1": 0.8754,
+    "train_sec": 7.51,
+    "n_features": 125
+  },
+  {
+    "model": "1C. Linear SVM (LinearSVC)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.7716,
+    "val_acc": 0.7652,
+    "test_acc": 0.7874,
+    "train_macro_f1": 0.77,
+    "val_macro_f1": 0.7647,
+    "test_macro_f1": 0.7854,
+    "train_sec": 0.63
+  },
+  {
+    "model": "1D. RBF-Kernel SVM (C=2.0)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.8843,
+    "val_acc": 0.8658,
+    "test_acc": 0.8704,
+    "train_macro_f1": 0.8836,
+    "val_macro_f1": 0.8667,
+    "test_macro_f1": 0.871,
+    "train_sec": 12.81
+  }
+]

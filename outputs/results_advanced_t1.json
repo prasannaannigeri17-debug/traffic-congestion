@@ -1,0 +1,46 @@
+[
+  {
+    "model": "2A. Random Forest (depth=16)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.9068,
+    "val_acc": 0.885,
+    "test_acc": 0.8929,
+    "train_macro_f1": 0.9067,
+    "val_macro_f1": 0.8865,
+    "test_macro_f1": 0.8939,
+    "train_sec": 1.15
+  },
+  {
+    "model": "2B. XGBoost (best_it=264)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.9105,
+    "val_acc": 0.8861,
+    "test_acc": 0.899,
+    "train_macro_f1": 0.9104,
+    "val_macro_f1": 0.8876,
+    "test_macro_f1": 0.9,
+    "train_sec": 6.66
+  },
+  {
+    "model": "2C. LightGBM (best_it=204)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.9122,
+    "val_acc": 0.8845,
+    "test_acc": 0.8955,
+    "train_macro_f1": 0.9121,
+    "val_macro_f1": 0.8859,
+    "test_macro_f1": 0.8966,
+    "train_sec": 1.51
+  },
+  {
+    "model": "3A. PyTorch MLP (ep=26)",
+    "track": "Track 1 (Date+Time+Weather)",
+    "train_acc": 0.888,
+    "val_acc": 0.8802,
+    "test_acc": 0.8865,
+    "train_macro_f1": 0.8874,
+    "val_macro_f1": 0.8812,
+    "test_macro_f1": 0.8871,
+    "train_sec": 18.71
+  }
+]
